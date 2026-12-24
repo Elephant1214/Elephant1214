@@ -25,7 +25,7 @@
 </p>
 <p align="left">
   <img src="https://cdn.modrinth.com/data/eUAcsHJD/9783bbadd9d9354d4c7a011fdfbe52f7452da321.png" height="32" align="middle" alt="" />
-  &nbsp;<b>UnlimitedEnchant</b> — allows server admins to modify the maximum level of any registered enchantment on their server (Paper/Purpur)
+  &nbsp;<b>UnlimitedEnchant</b> — allows server admins to modify stats and allowed levels of any registered enchantment (Paper/Purpur)
   &nbsp;<a href="https://modrinth.com/plugin/unlimitedenchant">Modrinth</a>
 </p>
 <p align="left">
