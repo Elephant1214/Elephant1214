@@ -19,14 +19,13 @@
 </p>
 <p align="left">
   <img src="https://media.forgecdn.net/avatars/thumbnails/932/408/64/64/638406988941958238.png" height="32" align="middle" alt="" />
-  &nbsp;<b>PaperFixes</b> — performance patches and bug fixes for Minecraft and Forge internals
+  &nbsp;<b>PaperFixes</b> — performance patches and bug fixes for Minecraft and Forge internals (1.12.2)
   &nbsp;<a href="https://www.curseforge.com/minecraft/mc-mods/paperfixes">CurseForge</a> ·
   <a href="https://modrinth.com/mod/paperfixes">Modrinth</a>
 </p>
 <p align="left">
-  <!-- TODO: swap this spacer for the UnlimitedEnchant logo once it's ready -->
-  <img width="32" alt="" />
-  &nbsp;<b>UnlimitedEnchant</b> — lets server admins push enchantment levels past vanilla limits (Paper/Purpur)
+  <img src="https://cdn.modrinth.com/data/eUAcsHJD/9783bbadd9d9354d4c7a011fdfbe52f7452da321.png" height="32" align="middle" alt="" />
+  &nbsp;<b>UnlimitedEnchant</b> — allows server admins to modify the maximum level of any registered enchantment on their server (Paper/Purpur)
   &nbsp;<a href="https://modrinth.com/plugin/unlimitedenchant">Modrinth</a>
 </p>
 <p align="left">
